@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#20663a" />
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="HandheldFriendly" content="true">
+  <meta name="format-detection" content="telephone=no">
+  <title>WREN Nepal | Wildlife Research & Education Network</title>
+  <meta name="description" content="Wildlife Research & Education Network redesign using only HTML, CSS, and JavaScript." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand touchable" style="display:flex;align-items:center;gap:8px;">
+        <img src="PHOTOS/image.png" alt="WREN Logo" style="height:36px;width:auto;display:inline-block;vertical-align:middle;">
+        <div>
+          <strong>WREN Nepal</strong>
+          <small>Wildlife Research & Education Network</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle touchable" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a class="touchable" href="#home">Home</a>
+        <a class="touchable" href="#about">About</a>
+        <a class="touchable" href="#programs">Programs</a>
+        <a class="touchable" href="#projects">Projects</a>
+        <a class="touchable" href="#gallery">Gallery</a>
+        <a class="touchable" href="#publications">Publications</a>
+        <a class="touchable" href="#team">BOD</a>
+        <a class="touchable" href="#advisor">Advisor</a>
+        <a class="touchable" href="#blog">Blog</a>
+        <a class="touchable" href="#volunteer">Volunteer</a>
+        <a class="touchable" href="#contact">Contact</a>
+        <a class="btn btn-sm touchable" href="#donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-slider" id="heroSlider">
+        <article class="slide active" style="background-image: linear-gradient(rgba(7, 31, 16, 0.58), rgba(7, 31, 16, 0.58)), url('https://images.unsplash.com/photo-1473773508845-188df298d2d1?auto=format&fit=crop&w=1600&q=80');">
+          <div class="container hero-content">
+            <span class="eyebrow">We Are Committed</span>
+            <h1>Towards Wildlife Research</h1>
+            <p>A modern concept redesign for Wildlife Research & Education Network that keeps the original conservation spirit while making the website cleaner, stronger, and easier to use.</p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn touchable">Explore Projects</a>
+              <a href="#about" class="btn btn-ghost touchable">Learn More</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" style="background-image: linear-gradient(rgba(7, 31, 16, 0.58), rgba(7, 31, 16, 0.58)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80');">
+          <div class="container hero-content">
+            <span class="eyebrow">We Are Devoted</span>
+            <h1>For Biodiversity Conservation</h1>
+            <p>WREN works to conserve biodiversity, promote sustainable use of natural resources, and strengthen environmental awareness in local communities in Nepal.</p>
+            <div class="hero-actions">
+              <a href="#programs" class="btn touchable">View Programs</a>
+              <a href="#donate" class="btn btn-ghost touchable">Support WREN</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" style="background-image: linear-gradient(rgba(7, 31, 16, 0.58), rgba(7, 31, 16, 0.58)), url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80');">
+          <div class="container hero-content">
+            <span class="eyebrow">We Aware</span>
+            <h1>Community for Wildlife Conservation</h1>
+            <p>From education and outreach to research, monitoring, and conservation campaigns, this version presents WREN with better storytelling, impact, and interaction.</p>
+            <div class="hero-actions">
+              <a href="#volunteer" class="btn touchable">Become a Volunteer</a>
+              <a href="#contact" class="btn btn-ghost touchable">Get in Touch</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="hero-controls container">
+        <button id="prevSlide" class="touchable" aria-label="Previous slide">←</button>
+        <div class="dots" id="heroDots"></div>
+        <button id="nextSlide" class="touchable" aria-label="Next slide">→</button>
+      </div>
+    </section>
+
+    <section class="highlights reveal">
+      <div class="container grid-3">
+        <div class="card highlight-card"><h3>Education</h3><p>Environmental learning, awareness programs, and outreach activities.</p></div>
+        <div class="card highlight-card"><h3>Research</h3><p>Field-based biodiversity study, wildlife monitoring, and documentation.</p></div>
+        <div class="card highlight-card"><h3>Conservation</h3><p>Campaigns and local participation for long-term environmental protection.</p></div>
+      </div>
+    </section>
+
+    <section class="section about reveal" id="about">
+      <div class="container split">
+        <div>
+          <span class="section-tag">About Us</span>
+          <h2>Wildlife Research and Education Network</h2>
+          <p>Wildlife Research and Education Network (WREN) is a non-government organization established in Nepal and registered in the District Administration Office, Kathmandu on March 16, 2020.</p>
+          <p>The mission of the organization is to conserve biodiversity, promote sustainable use of natural resources, and enhance and strengthen the environmental perceptions and activities of local communities in Nepal.</p>
+          <div class="inline-actions">
+            <a href="#programs" class="btn touchable">See Programs</a>
+            <a href="#team" class="btn btn-light touchable">Meet BOD</a>
+          </div>
+        </div>
+
+        <div class="about-panel card">
+          <div class="mini-card">
+            <h3>Vision</h3>
+            <p>Research and education for effective conservation.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Mission</h3>
+            <p>Disseminate conservation values through education and research.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Objectives</h3>
+            <ul>
+              <li>To research and monitor forest, wildlife, and biodiversity of Nepal.</li>
+              <li>To protect the country’s natural environment through involving local communities through awareness programs.</li>
+              <li>To conduct conservation campaigns by involving local government, community, citizen scientists, teachers, and students.</li>
+              <li>To promote the conservation of natural resources.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section programs reveal" id="programs">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Programs</span>
+          <h2>Education, research, and conservation</h2>
+     </div>
+
+        <div class="grid-3">
+          <article class="card program-card">
+            <div class="icon-badge">🌿</div>
+            <h3>Education and Outreach</h3>
+            <p>Environmental education, school awareness, community learning, and outreach activities that spread conservation values.</p>
+            <a href="#volunteer" class="text-link touchable">Join outreach</a>
+          </article>
+
+          <article class="card program-card">
+            <div class="icon-badge">🧭</div>
+            <h3>Research and Monitoring</h3>
+            <p>The objectives of the organization include research and monitoring of forest, wildlife, and biodiversity of Nepal.</p>
+            <a href="#publications" class="text-link touchable">Open publications</a>
+          </article>
+
+          <article class="card program-card">
+            <div class="icon-badge">🦉</div>
+            <h3>Conservation & Awareness</h3>
+            <p>Protection of natural environments through local awareness programs, campaigns, and participation from communities and institutions.</p>
+            <a href="#contact" class="text-link touchable">Work with WREN</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section metrics reveal">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-tag">Impact Snapshot</span>
+          <h2>Simple visual metrics</h2>
+          <p>A chart adds visual storytelling so visitors can quickly understand program reach and conservation effort.</p>
+        </div>
+
+        <div class="chart-card card">
+          <div class="chart-legend">
+            <span>Education Outreach</span>
+            <span>Research</span>
+            <span>Conservation Campaigns</span>
+            <span>Community Partnerships</span>
+          </div>
+          <canvas id="impactChart" width="900" height="380" aria-label="Impact chart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects reveal" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Projects</span>
+          <h2>Project photo collage</h2>
+          <p>This area is redesigned as a collage where project photos can be placed. Each card is touchable and can later be linked to a full project page or gallery.</p>
+        </div>
+
+        <div class="filter-row">
+          <button class="filter-btn active touchable" data-filter="all">All</button>
+          <button class="filter-btn touchable" data-filter="research">Research</button>
+          <button class="filter-btn touchable" data-filter="education">Education</button>
+          <button class="filter-btn touchable" data-filter="conservation">Conservation</button>
+        </div>
+
+        <div class="project-collage">
+          <article class="card project-card tall" data-category="research">
+            <div class="project-photo placeholder-photo">Put Project Photo Here</div>
+            <div class="project-body"><span class="pill">Research</span><h3>Wildlife Research and Conservation</h3><p>Field documentation, wildlife study, and biodiversity evidence gathering for conservation planning.</p><a href="#contact" class="text-link touchable">View project details</a></div>
+          </article>
+
+          <article class="card project-card wide" data-category="education">
+            <div class="project-photo placeholder-photo">Put Outreach Photo Here</div>
+            <div class="project-body"><span class="pill">Education</span><h3>Awareness Program</h3><p>Educational activities, local awareness, and student involvement for conservation values.</p><a href="#volunteer" class="text-link touchable">Take part</a></div>
+          </article>
+
+          <article class="card project-card" data-category="conservation">
+            <div class="project-photo placeholder-photo">Put Campaign Photo Here</div>
+            <div class="project-body"><span class="pill">Conservation</span><h3>Conduct Conservation Campaigns</h3><p>Community and local government participation in environmental and biodiversity protection campaigns.</p><a href="#about" class="text-link touchable">Learn more</a></div>
+          </article>
+
+          <article class="card project-card" data-category="research">
+            <div class="project-photo placeholder-photo">Put Monitoring Photo Here</div>
+            <div class="project-body"><span class="pill">Research</span><h3>Research and Monitor</h3><p>Monitoring forest, wildlife, and biodiversity through observation, documentation, and community support.</p><a href="#publications" class="text-link touchable">Related reports</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery reveal" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Gallery</span>
+          <h2>Photo Gallery</h2>
+          <p>Showcasing our field visits, awareness programs, conservation activities, and memorable moments.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card"><img src="PHOTOS/1.jpg" alt="Gallery Photo 1" class="gallery-img"></article>
+          <article class="gallery-card"><img src="PHOTOS/2.jpg" alt="Gallery Photo 2" class="gallery-img"></article>
+          <article class="gallery-card"><img src="PHOTOS/3.jpg" alt="Gallery Photo 3" class="gallery-img"></article>
+          <article class="gallery-card"><img src="PHOTOS/4.jpg" alt="Gallery Photo 4" class="gallery-img"></article>
+          <article class="gallery-card"><img src="PHOTOS/5.jpg" alt="Gallery Photo 5" class="gallery-img"></article>
+          <article class="gallery-card"><img src="PHOTOS/6.jpg" alt="Gallery Photo 6" class="gallery-img"></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="gallery-modal" id="galleryModal" aria-hidden="true">
+      <span class="gallery-close" id="galleryClose">&times;</span>
+      <img class="gallery-modal-content" id="galleryModalImg" alt="Expanded Image">
+    </div>
+
+    <section class="section publications reveal" id="publications">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Publications</span>
+          <h2>Research Reports & Downloadable Resources</h2>
+          <p>Explore our published reports, research findings, and downloadable resources.</p>
+        </div>
+
+        <div class="publications-grid">
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>FIRST EVIDENCE OF EURASIAN OTTER IN NEPAL IN THREE DECADES</h3><a href="PDF/first.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>Assessment of Bacterial Contamination in Drinking Water of Schools of Tokha Municipality, Kathmandu</h3><a href="PDF/second.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>PRESENCE OF EVIDENCE AND FACTORS AFFECTING DISTRIBUTION OF EURASIAN OTTER (Lutra lutra) IN THE PELMA RIVER, RUKUM EAST, NEPAL</h3><a href="PDF/third.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">Web Resource</span></div><h3>OTTER SURVEY ALONG THE SANIBHERI RIVER AND ITS TRIBUTARIES, THE PELMA AND UTTERGANGA RIVERS IN RUKUM DISTRICT, WESTERN NEPAL</h3><a href="https://wren.org.np/publication.php" target="_blank" rel="noopener" class="publication-btn">View Publication</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>AN UNUSUAL SIGHTING RECORD OF EURASIAN OTTER (Lutra lutra) IN KATHMANDU VALLEY, NEPAL</h3><a href="PDF/sixth.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>PEOPLE’S PERCEPTIONS OF THE EURASIAN OTTER (Lutra lutra) CONSERVATION IN MUGU DISTRICT, NEPAL</h3><a href="PDF/seventh.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>Water Infiltration Rate in the Kathmandu Valley of Nepal Amidst Present Urbanization and Land-Use Change</h3><a href="PDF/eight.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>Comparison of Vermicomposting Quality Using Different Food Beds</h3><a href="PDF/nine.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+          <article class="publication-card card"><div class="publication-top"><span class="publication-badge">PDF Report</span></div><h3>EFFECTS OF HABITAT VARIABLES ON THE DISTRIBUTION OF SMOOTH-COATED OTTERS (Lutrogale perspicillata) ALONG THE KAURIALA BRANCH OF THE KARNALI RIVER, NEPAL</h3><a href="PDF/ten.pdf" target="_blank" rel="noopener" class="publication-btn">Download Report</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wildlife-map reveal" id="wildlife-map">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Field Map</span>
+          <h2>Wildlife and project map</h2>
+  </div>
+
+        <div class="map-card card">
+          <div class="map-stage">
+            <button class="map-pin touchable" style="top: 35%; left: 25%;" data-region="Kathmandu" data-detail="WREN office contact point and education coordination area.">1</button>
+            <button class="map-pin touchable" style="top: 46%; left: 51%;" data-region="Research Zone" data-detail="Research and monitoring concept marker for biodiversity documentation.">2</button>
+            <button class="map-pin touchable" style="top: 58%; left: 70%;" data-region="Community Awareness Zone" data-detail="Awareness and conservation campaign concept marker.">3</button>
+            <div class="nepal-shape"></div>
+          </div>
+          <div class="map-info" id="mapInfo">
+            <h3>Click a point</h3>
+            <p>Project locations and field stories can appear here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blog reveal" id="blog">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Blog & News</span>
+          <h2>Dynamic updates</h2>
+        </div>
+        <div class="grid-3" id="blogContainer"></div>
+      </div>
+    </section>
+
+    <section class="section donate reveal" id="donate">
+      <div class="container split donate-wrap">
+        <div>
+          <span class="section-tag">Donate</span>
+          <h2>Support WREN Nepal</h2>
+          <p>Choose an amount and simulate a donation. After clicking the donate button, a QR code popup appears for bank transfer style donation display.</p>
+          <div class="amount-grid" id="amountGrid">
+            <button class="amount-btn active touchable" data-amount="1000">NPR 1000</button>
+            <button class="amount-btn touchable" data-amount="2500">NPR 2500</button>
+            <button class="amount-btn touchable" data-amount="5000">NPR 5000</button>
+            <button class="amount-btn touchable" data-amount="10000">NPR 10000</button>
+          </div>
+          <div class="custom-donate">
+            <label for="customAmount">Custom amount</label>
+            <input type="number" id="customAmount" min="100" placeholder="Enter amount in NPR">
+          </div>
+          <button class="btn touchable" id="donateNow">Simulate Donation</button>
+          <p class="form-message" id="donationMessage"></p>
+        </div>
+
+        <div class="card donation-card">
+          <h3>Why support this work?</h3>
+          <ul>
+            <li>Expand education and outreach activities</li>
+            <li>Support biodiversity research and monitoring</li>
+            <li>Strengthen conservation campaigns</li>
+            <li>Help build public awareness materials</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team reveal" id="advisor">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Advisor</span>
+          <h2>Advisor</h2>
+          <p>Our advisor provides valuable guidance, leadership, and professional support for our mission and future goals.</p>
+        </div>
+
+        <div class="advisor-center">
+          <article class="card team-card">
+            <img src="PHOTOS/advisor.png" alt="Dr. Sudip Regmi">
+            <div class="team-card-body">
+              <h3>Dr. Sudip Regmi</h3>
+              <p>Advisor</p>
+              <span>PhD in Biopharmacy</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team reveal" id="team">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">BOD</span>
+          <h2>Board of Directors</h2>
+          <p>The real board photos and names are used here from the original website, with cleaner cards and touchable layout.</p>
+        </div>
+
+        <div class="team-grid grid-4">
+          <article class="card team-card"><img src="PHOTOS/mohan.png" alt="Mohan Bikram Shrestha"><div class="team-card-body"><h3>Mohan Bikram Shrestha</h3><p>President</p><span>M.Sc.Environmental Science</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/rosila.png" alt="Rosila Koju"><div class="team-card-body"><h3>Rosila Koju</h3><p>Vice President</p><span>M.Sc.Environmental Science</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/subarna.png" alt="Subarna Raj Ghimire"><div class="team-card-body"><h3>Subarna Raj Ghimire</h3><p>Secretary</p><span>M.Sc.Zoology</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/purna.png" alt="Purna Man Shrestha"><div class="team-card-body"><h3>Purna Man Shrestha</h3><p>Treasurer</p><span>M.Sc.Zoology</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/rajeshwor.png" alt="Rajeshwor Rijal"><div class="team-card-body"><h3>Rajeshwor Rijal</h3><p>Member</p><span>M.A. RD</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/raju.png" alt="Raju Shrestha"><div class="team-card-body"><h3>Raju Shrestha</h3><p>Member</p><span>MBS</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/dipika.png" alt="Dipika Adhikari"><div class="team-card-body"><h3>Dipika Adhikari</h3><p>Member</p><span>M.A English</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/ganga.png" alt="Ganga Shrestha"><div class="team-card-body"><h3>Ganga Shrestha</h3><p>Member</p><span>B.Sc.Environment Science</span></div></article>
+          <article class="card team-card"><img src="PHOTOS/ananda.png" alt="Ananda Kumar Shrestha"><div class="team-card-body"><h3>Ananda Kumar Shrestha</h3><p>Member</p><span>B.Sc.Environment Science</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section volunteer reveal" id="volunteer">
+      <div class="container split volunteer-wrap">
+        <div>
+          <span class="section-tag">Volunteer</span>
+          <h2>Join conservation activities</h2>
+          <p>Visitors can now directly express interest in WREN’s education, research, and conservation work through a validated volunteer form.</p>
+        </div>
+
+        <form class="card form-card" id="volunteerForm" novalidate>
+          <div class="form-row"><label for="volName">Full Name</label><input type="text" id="volName" name="name" placeholder="Your full name"><small class="error"></small></div>
+          <div class="form-row"><label for="volEmail">Email</label><input type="email" id="volEmail" name="email" placeholder="your@email.com"><small class="error"></small></div>
+          <div class="form-row"><label for="volInterest">Area of Interest</label><select id="volInterest" name="interest"><option value="">Select an area</option><option>Wildlife Research</option><option>Education Outreach</option><option>Community Conservation</option><option>Content & Media</option></select><small class="error"></small></div>
+          <div class="form-row"><label for="volMessage">Why do you want to join?</label><textarea id="volMessage" name="message" rows="4" placeholder="Write a short message"></textarea><small class="error"></small></div>
+          <button class="btn touchable" type="submit">Submit Volunteer Form</button>
+          <p class="form-message" id="volunteerMessage"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <div class="container split contact-wrap">
+        <div>
+          <span class="section-tag">Contact</span>
+          <h2>Contact WREN Nepal</h2>
+
+          <div class="contact-list">
+            <p><strong>Address:</strong> Tokha-03, Kathmandu, Nepal</p>
+            <p><strong>Email:</strong> <a class="touchable" href="mailto:info@wren.org.np">info@wren.org.np</a></p>
+            <p><strong>Phone:</strong> <a class="touchable" href="tel:9841576958">9841576958</a> / <a class="touchable" href="tel:9841780214">9841780214</a></p>
+            <p><strong>Opening Hour:</strong> Sun - Fri, 6:00 - 6:00</p>
+          </div>
+
+          <div class="footer-social-row contact-social-row">
+            <a class="touchable social-icon-link" href="https://www.facebook.com/wren.org.np/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i><span>Facebook</span></a>
+            <a class="touchable social-icon-link" href="https://www.youtube.com/channe/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i><span>YouTube</span></a>
+            <a class="touchable social-icon-link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+            <a class="touchable social-icon-link" href="mailto:info@wren.org.np" aria-label="Email"><i class="fa-solid fa-envelope"></i><span>Email</span></a>
+          </div>
+        </div>
+
+        <form class="card form-card" id="contactForm" novalidate>
+          <div class="form-row"><label for="contactName">Name</label><input type="text" id="contactName" name="name" placeholder="Your name"><small class="error"></small></div>
+          <div class="form-row"><label for="contactEmail">Email</label><input type="email" id="contactEmail" name="email" placeholder="you@example.com"><small class="error"></small></div>
+          <div class="form-row"><label for="contactSubject">Subject</label><input type="text" id="contactSubject" name="subject" placeholder="Subject"><small class="error"></small></div>
+          <div class="form-row"><label for="contactMessageField">Message</label><textarea id="contactMessageField" name="message" rows="4" placeholder="Write your message"></textarea><small class="error"></small></div>
+          <button type="submit" class="btn touchable">Send Message</button>
+          <p class="form-message" id="contactMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Office Contact</h3>
+        <p>Tokha-03, Kathmandu, Nepal</p>
+        <p><a class="touchable footer-email" href="mailto:info@wren.org.np"><i class="fa-solid fa-envelope"></i><span>info@wren.org.np</span></a></p>
+
+        <div class="social-row footer-social-row">
+          <a class="touchable social-icon-only" href="https://www.facebook.com/wren.org.np/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="touchable social-icon-only" href="https://www.youtube.com/channe/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a class="touchable social-icon-only" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a class="touchable social-icon-only" href="mailto:info@wren.org.np" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a class="touchable social-icon-only" href="tel:9841576958" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          <a class="touchable social-icon-only" href="https://maps.google.com/?q=Tokha-03,Kathmandu,Nepal" target="_blank" rel="noopener" aria-label="Location"><i class="fa-solid fa-location-dot"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Services Areas</h4>
+        <ul>
+          <li><a class="touchable" href="#programs">Wildlife Research and Conservation</a></li>
+          <li><a class="touchable" href="#projects">Research and Monitor</a></li>
+          <li><a class="touchable" href="#projects">Conduct Conservation Campaigns</a></li>
+          <li><a class="touchable" href="#programs">Awareness Program</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Useful Pages</h4>
+        <ul>
+          <li><a class="touchable" href="#about">About Us</a></li>
+          <li><a class="touchable" href="#contact">Contact Us</a></li>
+          <li><a class="touchable" href="#team">Our Team</a></li>
+          <li><a class="touchable" href="#projects">Projects</a></li>
+          <li><a class="touchable" href="#donate">Donate</a></li>
+          <li><a class="touchable" href="#advisor">Advisor</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Wildlife Research & Education Network. All Right Reserved.</p>
+      <a href="#top" class="back-top touchable" id="backTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <div class="modal" id="qrModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel card" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+      <button class="modal-close touchable" id="closeQrModal" aria-label="Close popup">×</button>
+      <span class="section-tag">Bank QR</span>
+      <h3 id="qrTitle">Scan to Support WREN Nepal</h3>
+      <div class="qr-box">
+        <img id="qrImage" src="PHOTOS/qr.png" alt="WREN Nepal QR Code">
+      </div>
+      <p id="qrAmountText">Selected Amount: NPR 1,000</p>
+      <p class="modal-note"> <strong>Please wirte your name on the remarks</strong> </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
